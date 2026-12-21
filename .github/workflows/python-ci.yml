@@ -53,7 +53,7 @@ jobs:
     steps:
       - name: Get Python Versions
         id: get-versions
-        uses: lupaxa-actions-toolbox/get-language-versions@7dda2912be25435b135d3b1b25eefe0b23801f2a  # v0.1.5
+        uses: lupaxa-actions-toolbox/get-language-versions@669b6d71bfeca679626ccb3d95442de300b23669  # v0.1.6
         with:
           language: python
           min-version: "3.11"
